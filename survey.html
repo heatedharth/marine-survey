@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Survey - Amy Nguyen</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/process_form.js"></script>
+</head>
+
+<body>
+    <div id="headerTitle">
+        <h1>What sea creature are you?</h1>
+    </div>
+    <div id="mainContent">
+        <div id="sideBar">
+            <img src="img/kelp.jpg" alt="kelp forest">
+        </div>
+        <form id="bothForms">
+            <div id="personalInfo">
+                <fieldset>
+                    <legend>Personal Information</legend>
+                    <label for="firstName">First name:</label>
+                    <input type="text" id="firstName" name="firstName">
+                    <span id="firstNameHint" class="hint"></span><br><br>
+
+                    <label for="lastName">Last name:</label>
+                    <input type="text" id="lastName" name="lastName">
+                    <span id="lastNameHint" class="hint"></span><br><br>
+
+                    <label for="phoneNum">Phone number:</label>
+                    <input type="text" id="phoneNum" name="phoneNum">
+                    <span id="phoneNumHint" class="hint"></span><br><br>
+
+                    <label for="emailAddress">Email address:</label>
+                    <input type="text" id="emailAddress" name="emailAddress">
+                    <span id="emailAddressHint" class="hint"></span><br><br>
+
+                    <label for="webSite">Student server URL:</label>
+                    <input type="text" id="webSite" name="webSite">
+                    <span id="webSiteHint" class="hint"></span><br><br>
+                </fieldset>
+            </div>
+            <div id="surveyQuestion">
+                <fieldset>
+                    <legend>Survey Questions</legend>
+                    <p>Select a food source:</p>
+                    <input type="radio" id="food1" name="food" value="plankton">
+                    <label for="food1">zooplankton</label><br>
+                    <input type="radio" id="food2" name="food" value="algae">
+                    <label for="food2">algae</label>
+
+                    <br>
+
+                    <p>Select a mode of transportation:</p>
+                    <input type="radio" id="transport1" name="transport" value="">
+                    <label for="transport1">drifting in the currents</label><br>
+                    <input type="radio" id="transport2" name="transport" value="">
+                    <label for="transport2">crawling around</label><br><br>
+                    <button type="submit" value="Submit">Submit </button>
+                </fieldset>
+            </div>
+        </form>
+    </div>
+    <div id="displayInfo">
+        <div id="infoDisplay"></div>
+        <div id="badgeDisplay"></div>
+    </div>
+    <div id="footerText">
+        <h2>Created for DIG 3716c by Amy Nguyen</h2>
+    </div>
+</body>
+
+</html>

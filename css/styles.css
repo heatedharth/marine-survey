@@ -1,0 +1,76 @@
+body {
+    padding: 30px;
+    background-color: #c4dbd9;
+}
+
+#mainContent {
+    background-color: #f5f9f8;
+    border: 2px solid #37846f;
+    margin: 10px;
+    font-family: 'Trebuchet MS', sans-serif;
+    color: #37846f;
+}
+
+legend {
+    color: #08513f;
+    font-weight: bold;
+    font-size: large;
+}
+
+#headerTitle {
+    border: 5px outset #37846f;
+    border-radius: 7px;
+    margin: auto;
+    margin-top: 10px;
+    font-family: Georgia, serif;
+    text-align: center;
+    background-color: #64af9b;
+    width: 700px
+}
+
+#sideBar {
+    position: absolute;
+    right: 100px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+img {
+    height: 500px;
+    margin: auto;
+}
+
+#personalInfo {
+    width: 960px;
+    margin: 10px;
+    padding: 10px;
+}
+
+#surveyQuestion {
+    width: 960px;
+    margin: 10px;
+    padding: 10px;
+}
+
+#displayInfo {
+    background-color: #f5f9f8;
+    padding: 20px;
+    width: fit-content;
+    margin: auto;
+    border: 2px solid #37846f;
+    border-radius: 7px;
+    font-family: 'Trebuchet MS', sans-serif;
+    text-align: center;
+    color: #37846f;
+}
+
+#footerText {
+    border: 5px outset #37846f;
+    border-radius: 7px;
+    margin: auto;
+    margin-top: 10px;
+    font-family: Georgia, serif;
+    text-align: center;
+    background-color: #64af9b;
+    width: 700px;
+}
